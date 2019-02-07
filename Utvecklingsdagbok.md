@@ -1,4 +1,4 @@
-# *02/07-18
+# 02/07-18
 
 ##  Vad har jag gjort idag?
 
