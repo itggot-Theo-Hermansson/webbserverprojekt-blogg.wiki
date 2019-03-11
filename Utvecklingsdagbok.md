@@ -25,3 +25,17 @@ Jag hade problem med att lagra bilder vilket jag inte har lyckats lösa under le
 ## Vad ska jag göra nästa gång?
 
 Nästa gång kommer jag att färdigställa sidan genom att kunna lagra filer i databasen.
+
+# 02/28-18
+
+##  Vad har jag gjort idag?
+
+Idag blev det att ändra fokus från att lagra bilder i databasen till att kunna göra kontojusteringar. Exempelvis byta användarnamn etc.
+
+## Vilka problem stötte jag på?
+
+Hade problem med att uppdatera rader i databasen under tidiga delar av lektionen.
+
+## Vad ska jag göra nästa gång?
+
+Jag skall färdigställa bloggen, små funktionalitet skall bli klart så projektet kan lämnas in.
