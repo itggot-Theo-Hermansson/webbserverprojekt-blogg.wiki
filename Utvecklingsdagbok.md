@@ -39,3 +39,18 @@ Hade problem med att uppdatera rader i databasen under tidiga delar av lektionen
 ## Vad ska jag göra nästa gång?
 
 Jag skall färdigställa bloggen, små funktionalitet skall bli klart så projektet kan lämnas in.
+
+# 03/14-18
+
+##  Vad har jag gjort idag?
+
+Idag har jag färdigställt nästan alla funktioner.
+
+## Vilka problem stötte jag på?
+
+UNIQUE Constraint när jag försökte lagra User Id.
+
+## Vad ska jag göra nästa gång?
+
+Vid nästa tillfälle kommer jag att göra några små justeringar som bidrar till att projektet blir färdigt.
+
