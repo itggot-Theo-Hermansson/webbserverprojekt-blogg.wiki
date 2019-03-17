@@ -2,11 +2,11 @@
 
 ##  Vad har jag gjort idag?
 
-Idag har jag repeterat både sinatra samt sql för att kunna genomföra projektet. 
+Idag har jag repeterat både sinatra samt sql för att kunna genomföra projektet. Jag har även genomfört diverse tester för att kunna komma igång snabbare vid nästa tillfälle.
 
 ## Vilka problem stötte jag på?
 
-Det problem som jag hade var att jag inte fick sessions att fungera vilket löstes med lite hjälp. 
+Det problem som jag hade var att jag inte fick sessions att fungera vilket löstes med lite hjälp. Detta gjorde att det var svårt att genomföra inloggning.  
 
 ## Vad ska jag göra nästa gång?
 
@@ -16,11 +16,11 @@ Nästa gång kommer jag att påbörja skiss samt kodande av bloggen.
 
 ##  Vad har jag gjort idag?
 
-Idag har jag färdigställt det mesta utav bloggen och applicerat css. Det är nu lite små funktionalitet kvar.
+Idag har jag färdigställt det mesta utav bloggen och applicerat css. Det är nu funktionalitet som att ändra användarnamn och edita posts som kvarstår. 
 
 ## Vilka problem stötte jag på?
 
-Jag hade problem med att lagra bilder vilket jag inte har lyckats lösa under lektionen.
+Jag hade problem med att lagra bilder vilket jag inte har lyckats lösa under lektionen. Dessa bilder skulle lagras i både profilen och de inlägg som görs på sidan.
 
 ## Vad ska jag göra nästa gång?
 
@@ -30,7 +30,7 @@ Nästa gång kommer jag att färdigställa sidan genom att kunna lagra filer i d
 
 ##  Vad har jag gjort idag?
 
-Idag blev det att ändra fokus från att lagra bilder i databasen till att kunna göra kontojusteringar. Exempelvis byta användarnamn etc.
+Idag blev det att ändra fokus från att lagra bilder i databasen till att kunna göra kontojusteringar. Exempelvis byta användarnamn etc. Detta har jag lyckats med och använde även liknande funktioner för att färdigställe post edits.
 
 ## Vilka problem stötte jag på?
 
@@ -44,13 +44,13 @@ Jag skall färdigställa bloggen, små funktionalitet skall bli klart så projek
 
 ##  Vad har jag gjort idag?
 
-Idag har jag färdigställt nästan alla funktioner.
+Idag har jag färdigställt resterande funktioner, som att edita posts och ta bort dem. 
 
 ## Vilka problem stötte jag på?
 
-UNIQUE Constraint när jag försökte lagra User Id.
+UNIQUE Constraint när jag försökte lagra User Id. Detta bidrog till att användare endast kunde göra ett inlägg per konto. 
 
 ## Vad ska jag göra nästa gång?
 
-Vid nästa tillfälle kommer jag att göra några små justeringar som bidrar till att projektet blir färdigt.
+Detta var sista tillfället!
 
